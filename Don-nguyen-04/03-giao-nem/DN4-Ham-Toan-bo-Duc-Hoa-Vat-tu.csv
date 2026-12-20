@@ -1,0 +1,27 @@
+﻿Phạm vi,Hạng mục,Đơn vị,Chống sàn,Chống dầm,Tổng,Ghi chú
+Mô hình,Vị trí cột chống,vị trí,506,958,1464,Không cộng với số đoạn
+Mô hình,Đoạn cây đứng,đoạn,816,958,1774,Bao gồm các cỡ bên dưới
+Chi tiết cột,Cây đứng 500 mm,đoạn,310,0,310,
+Chi tiết cột,Cây đứng 2000 mm,đoạn,0,296,296,
+Chi tiết cột,Cây đứng 2500 mm,đoạn,506,318,824,
+Chi tiết cột,Cây đứng 2700 mm,đoạn,0,344,344,
+Mô hình,Bát nêm,cái,1518,2578,4096,
+Mô hình,Kích chân L50,cái,506,958,1464,Hành trình 66–191 mm (đạt 50–200 mm)
+Mô hình,Kích U L50,cái,506,958,1464,Hành trình 66–191 mm (đạt 50–200 mm)
+Mô hình,Đai ốc,cái,1012,1916,2928,
+Cộng nhóm,Tổng kích,cái,1012,1916,2928,
+Mô hình,Giằng ngang 1.150,thanh,1680,3159,4839,Dài 1150 mm · 100% Đức Hòa
+Mô hình,Giằng ngang bù ngoài mẫu,thanh,0,0,0,Không dùng thanh ngoài mẫu
+Cộng nhóm,Tổng giằng ngang,thanh,1680,3159,4839,
+Mô hình,Giằng chéo minh họa,thanh,0,0,0,Không có trong bảng Đức Hòa
+Mô hình,Ván đáy nguyên mảng,mảng,99,129,228,Không phải số tấm mua
+Mô hình,Diện tích ván đáy 18 mm,m²,887.5715,177.6414,1065.2129,Chưa chia tấm
+Mô hình,Xà gồ chính,thanh,186,491,677,50x100 mm
+Mô hình,Xà gồ phụ,thanh,1116,325,1441,50x50 mm
+Mô hình,Dài trên 3000 mm,thanh,603,242,845,Thuộc hai dòng trên; chưa có phương án nối
+Quy đổi lý thuyết,Xà gồ chính 1500 mm,phôi,547,557,1104,"Không tái dùng đầu dư; chưa tính mạch cắt, nối hoặc hao hụt"
+Quy đổi lý thuyết,Xà gồ phụ 1500 mm,phôi,2590,1185,3775,"Không tái dùng đầu dư; chưa tính mạch cắt, nối hoặc hao hụt"
+Cộng quy đổi,Tổng phôi 1500 mm,phôi,3137,1742,4879,Không cộng với số thanh mô hình
+Quy đổi lý thuyết,Xà gồ chính 3000 mm,phôi,331,491,822,"Không tái dùng đầu dư; chưa tính mạch cắt, nối hoặc hao hụt"
+Quy đổi lý thuyết,Xà gồ phụ 3000 mm,phôi,1581,684,2265,"Không tái dùng đầu dư; chưa tính mạch cắt, nối hoặc hao hụt"
+Cộng quy đổi,Tổng phôi 3000 mm,phôi,1912,1175,3087,Không cộng với số thanh mô hình
