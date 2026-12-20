@@ -20,7 +20,7 @@ Thư mục này đã bỏ tiền tố `DN4-` trong tên file để gọn và d�
 | [`02-Tang-1/Thong-ke-Tang-1.xlsx`](02-Tang-1/Thong-ke-Tang-1.xlsx) | File Excel gộp 3 sheet (`Tong hop vat tu`, `Chi tiet cum`, `Cop pha Tang 1`). |
 | [`02-Tang-1/anh/`](02-Tang-1/anh/) | 8 ảnh mặt bằng, phối cảnh, dốc hầm, mái đón đông, dầm biên nam và sơ đồ lưới. |
 | [`Tong-hop-cop-pha-Ham-va-Tang-1.csv`](Tong-hop-cop-pha-Ham-va-Tang-1.csv) | Tổng hợp cốp pha 12 mm & 18 mm cho hầm + tầng 1, quy đổi tấm 1.220 × 2.440 mm. |
-| [`Tong-hop-cop-pha-Ham-va-Tang-1.xlsx`](Tong-hop-cop-pha-Ham-va-Tang-1.xlsx) | Bản Excel định dạng sẵn của bảng tổng hợp cốp pha hầm + tầng 1. |
+| [`Tong-hop-cop-pha-Ham-va-Tang-1.xlsx`](Tong-hop-cop-pha-Ham-va-Tang-1.xlsx) | File Excel 2 sheet (`Tom tat 12mm va 18mm` và `Tong hop chi tiet`) cho hầm + tầng 1. |
 | [`_luu-tru/`](_luu-tru/) | Các file lưu trữ cũ (phương án ép cứng giằng 1.150 mm và `.bak`), chỉ giữ để đối chiếu. |
 
 *(Tất cả 7 file `.csv` đang dùng trong thư mục này được lưu dạng `UTF-8 BOM` phân cách bằng `;` để Excel vùng VN/EU tách cột khi mở trực tiếp; luôn dùng các file `.xlsx` nếu mở trên máy vùng US.)*
@@ -29,7 +29,8 @@ Thư mục này đã bỏ tiền tố `DN4-` trong tên file để gọn và d�
 
 - **2.294 vị trí chân chống** (`1.344` dầm + `950` sàn), `0` va chạm chân–chân (`min c/c = 175,0 mm`), `0` va chạm cột.
 - **Giáo dầm `D`:** 2 hàng đối xứng tim dầm (`600 mm` với dầm 400; `500 mm` với dầm biên 300 trên dải đất dư ~10 cm; `555 mm` với dầm 220). Riêng `DamY_18` dịch về phía tây (`x ≤ 231.500 mm`) tránh dốc hầm `Doc_Ham_001`.
-- **Giằng & phụ kiện:** giằng ngang theo nhịp thực `316–1.147 mm` (`8.612` thanh), giằng chéo biên Ø34 minh họa (`2.149` thanh), xà gồ chính 50×100 (`938` thanh), xà gồ phụ 50×50 (`1.347` thanh), ván đáy 18 mm (`1.143,82 m²`).
+- **Giằng & phụ kiện:** giằng ngang theo nhịp thực `316–1.147 mm` (`8.612` thanh), giằng chéo biên Ø34 minh họa (`2.149` thanh), xà gồ chính 50×100 (`939` thanh), xà gồ phụ 50×50 (`1.347` thanh), ván đáy 18 mm trong mô hình (`1.138,66 m²`).
+- **Cốp pha tổng hợp (`Tong-hop-vat-tu.csv` / `Thong-ke-Ham.xlsx`):** ván **18 mm** `1.350,57 m²` (`454 / 500` tấm `1220×2440`), ván **12 mm** `929,35 m²` (`313 / 344` tấm; chưa gồm thành biên bản nền hầm `45,73 m²` và vách hầm `VH1–VH7` dài `154,81 m` chưa dựng trong 3D).
 - **Quy ước màu cây đứng:** tím `500 mm`, xanh dương `2.000 mm`, xanh lục `2.500 mm`, đỏ san hô `2.700 mm`. Giằng ngang `D` màu cam, `S` màu xanh lam.
 - **Lưu ý thi công:** `Ho_ga_Nap` có 5 chân (`D095-Z-500` và `S057-Z-120`) đi qua vùng nắp ga; 77 chân hàng ngoài dầm biên đặt trên phần đất dư ~10 cm; mô hình chưa kiểm toán chịu lực, ổn định và hành trình kích thực tế.
 
@@ -54,7 +55,7 @@ Thư mục này đã bỏ tiền tố `DN4-` trong tên file để gọn và d�
   - `HA-550` (dải hạ cốt tây & nam `−0,550 m`): `203` chân
   - `WC1-50` (ô WC1 hạ cốt `−0,050 m`): `79` chân
 - **Giằng & phụ kiện:** `4.764` đoạn cây đứng (`500`: `983`, `1.000`: `1.030`, `1.500`: `175`, `2.000`: `67`, `2.500`: `267`, `2.700`: `2.242`), `10.040` bát nêm, `12.522` giằng ngang (`129` thanh `~1.150 mm` + `12.393` thanh nhịp thực), `2.229` giằng chéo biên Ø34 minh họa, xà gồ chính 50×100 (`1.034` thanh, `1.418,0 md`), xà gồ phụ 50×50 (`1.457` thanh, `4.145,8 md`).
-- **Diện tích ván đáy 18 mm trong mô hình:** `1.022,29 m²` (`D`: `218,25 m²`, `S`: `804,04 m²`), khớp sát với `1.038,66 m²` phần lõi (`đáy dầm + đáy sàn`) trong [`Cop-pha-Tang-1.csv`](02-Tang-1/Cop-pha-Tang-1.csv) (lệch `16,37 m²` ~`1,6%` do bỏ qua 2 dầm trong lòng thang `KC59_029_1`/`030_1`, giao cột và khe dải sàn `< 450 mm`).
+- **Cốp pha tổng hợp (`Tong-hop-vat-tu.csv` / `Thong-ke-Tang-1.xlsx`):** ván **18 mm** `1.099,86 m²` (`370 / 407` tấm `1220×2440`), ván **12 mm** `995,41 m²` (`335 / 368` tấm; chưa gồm cổ bậc cầu thang). Riêng phần ván đáy khung chính 18 mm trong mô hình là `1.022,29 m²` (`D`: `218,25 m²`, `S`: `804,04 m²`), khớp sát với `1.038,66 m²` ở [`Cop-pha-Tang-1.csv`](02-Tang-1/Cop-pha-Tang-1.csv) (lệch `16,37 m²` ~`1,6%` do bỏ qua 2 dầm trong lòng thang `KC59_029_1`/`030_1`, giao cột và khe dải sàn `< 450 mm`).
 - **Lưu ý thi công & giới hạn:**
   - Hệ giáo trên dốc hầm (`291` chân) cao `4,5–7,6 m`, cần kê nêm gỗ bù dốc (`0–20 mm` do làm tròn lên) và **kiểm toán ổn định, giằng liên kết chéo/ngang riêng** trước khi thi công.
   - Hai dầm biên nam `KC59_023_1` / `KC59_024_1` (`220×400`) dính sát mặt nam `KC59_022_1` (`400×600`) nên được chống bằng **hàng chân đơn** tại `y = −59.000 mm` (cách hàng nam `KC59_022_1` `190 mm`) để không xuyên đỉnh U-head vào `KC59_022_1`; hiện trường cần **kẹp/giằng ngang liên kết vào tháp `KC59_022_1`**.
