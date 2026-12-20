@@ -1,0 +1,26 @@
+﻿Phạm vi,Hạng mục,Đơn vị,Chống dầm (D),Chống sàn (S),Tổng,Ghi chú
+Mô hình,Số cụm,cụm,178,114,292,"Tầng 1 → Sàn tầng 2 (+4,200 / +4,150)"
+Mô hình,Vị trí cột chống,vị trí,1499,821,2320,"Gồm vùng dốc hầm, −0,550, WC1 −0,050 và sân ngoài −0,450"
+Chi tiết cột,Cây đứng 500 mm,đoạn,965,18,983,
+Chi tiết cột,Cây đứng 1000 mm,đoạn,390,640,1030,
+Chi tiết cột,Cây đứng 1500 mm,đoạn,63,112,175,
+Chi tiết cột,Cây đứng 2000 mm,đoạn,37,30,67,
+Chi tiết cột,Cây đứng 2500 mm,đoạn,177,90,267,
+Chi tiết cột,Cây đứng 2700 mm,đoạn,1430,812,2242,
+Mô hình,Tổng đoạn cây đứng,đoạn,3062,1702,4764,
+Mô hình,Bát nêm,cái,6386,3654,10040,
+Mô hình,Kích chân L50,cái,1499,821,2320,Hành trình 50–200 mm
+Mô hình,Kích U L50,cái,1499,821,2320,Hành trình 50–200 mm
+Mô hình,Kê gỗ đáy 100 mm,viên,0,0,0,Bù chiều cao giữ hành trình kích ≤ 200 mm
+Mô hình,Giằng ngang ~1.150 mm,thanh,129,0,129,
+Mô hình,Giằng ngang theo nhịp thực (<1.145 mm),thanh,7847,4546,12393,Theo đúng mẫu 4 ô
+Cộng nhóm,Tổng giằng ngang,thanh,7976,4546,12522,
+Mô hình,Giằng chéo biên (Ø34 minh họa),thanh,1487,742,2229,
+Mô hình,Ván đáy 18 mm (nguyên mảng),mảng,178,114,292,Không phải số tấm mua
+Mô hình,Diện tích ván đáy 18 mm,m²,218.25,804.04,1022.29,Chưa tính hao hụt cắt
+Mô hình,Xà gồ chính 50x100,thanh,761,273,1034,Tổng 1418.0 md
+Mô hình,Xà gồ phụ 50x50,thanh,439,1018,1457,Tổng 4145.8 md
+Quy đổi lý thuyết,Phôi xà gồ chính 1.500 mm,phôi,761,746,1507,Chưa tái dùng đầu dư/hao hụt
+Quy đổi lý thuyết,Phôi xà gồ phụ 1.500 mm,phôi,1446,2082,3528,Chưa tái dùng đầu dư/hao hụt
+Quy đổi lý thuyết,Phôi xà gồ chính 3.000 mm,phôi,761,471,1232,Chưa tái dùng đầu dư/hao hụt
+Quy đổi lý thuyết,Phôi xà gồ phụ 3.000 mm,phôi,841,1202,2043,Chưa tái dùng đầu dư/hao hụt

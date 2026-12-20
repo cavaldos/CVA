@@ -1,0 +1,33 @@
+﻿Tầng,Hạng mục,Độ dày đề xuất,Diện tích thực (m²),Tấm 1220x2440 lý thuyết,Tấm +10% hao hụt,Ghi chú
+Hầm (kết cấu T1),Đáy dầm,18 mm,205.26,69,76,Trừ nút cột và giao dầm ưu tiên
+Hầm (kết cấu T1),Đáy sàn,18 mm,951.30,320,352,"Trừ dầm, cột, lỗ kỹ thuật, ô thang"
+Hầm (kết cấu T1),Cộng đáy khung chính,18 mm,1156.56,389,428,
+Hầm (kết cấu T1),Đáy cầu thang (bản nghiêng + chiếu nghỉ + dầm nghỉ),18 mm,60.17,21,23,Mục phụ
+Hầm (kết cấu T1),Đáy dốc hầm,18 mm,133.84,45,50,"Mục phụ (dốc TB 15,16% trên mô hình)"
+Hầm (kết cấu T1),TỔNG VÁN 18 MM,18 mm,1350.57,454,500,Đủ cả thang/dốc
+Hầm (kết cấu T1),Thành dầm,12 mm,550.17,185,204,"Trừ phần giao sàn, cột, dầm ngang"
+Hầm (kết cấu T1),Thành biên sàn / giật cốt / lỗ mở,12 mm,14.80,5,6,Mép ngoài và thành lỗ kỹ thuật
+Hầm (kết cấu T1),Cột (4 mặt trừ nút dầm/sàn),12 mm,322.46,109,120,Có thể đổi sang 18 mm nếu muốn cứng hơn
+Hầm (kết cấu T1),Cộng thành & cột khung chính,12 mm,887.43,299,328,
+Hầm (kết cấu T1),Thành cầu thang (chưa gồm cổ bậc),12 mm,32.06,11,12,Mục phụ; cần cộng thêm ván cổ bậc nếu đổ liền
+Hầm (kết cấu T1),Thành dốc hầm,12 mm,9.86,4,4,Mục phụ
+Hầm (kết cấu T1),TỔNG VÁN 12 MM,12 mm,929.35,313,344,Đủ cả thang/dốc
+Hầm (kết cấu T1),TỔNG DIỆN TÍCH CỐP PHA (khung chính),12+18 mm,2043.99,687,756,
+Hầm (kết cấu T1),TỔNG DIỆN TÍCH CỐP PHA (gồm thang/dốc),12+18 mm,2279.92,766,843,
+Tầng 1 (kết cấu T2),Đáy dầm,18 mm,228.45,77,85,Trừ nút cột và giao dầm ưu tiên
+Tầng 1 (kết cấu T2),Đáy sàn,18 mm,810.21,273,300,"Trừ dầm, cột, lỗ kỹ thuật, ô thang"
+Tầng 1 (kết cấu T2),Cộng đáy khung chính,18 mm,1038.66,349,384,
+Tầng 1 (kết cấu T2),Đáy cầu thang (bản nghiêng + chiếu nghỉ + dầm nghỉ),18 mm,61.20,21,23,Mục phụ
+Tầng 1 (kết cấu T2),TỔNG VÁN 18 MM,18 mm,1099.86,370,407,Đủ cả thang/dốc
+Tầng 1 (kết cấu T2),Thành dầm,12 mm,625.44,211,232,"Trừ phần giao sàn, cột, dầm ngang"
+Tầng 1 (kết cấu T2),Thành biên sàn / giật cốt / lỗ mở,12 mm,1.52,1,1,Mép ngoài và thành lỗ kỹ thuật
+Tầng 1 (kết cấu T2),Cột (4 mặt trừ nút dầm/sàn),12 mm,334.27,113,124,Có thể đổi sang 18 mm nếu muốn cứng hơn
+Tầng 1 (kết cấu T2),Cộng thành & cột khung chính,12 mm,961.23,323,356,
+Tầng 1 (kết cấu T2),Thành cầu thang (chưa gồm cổ bậc),12 mm,34.18,12,13,Mục phụ; cần cộng thêm ván cổ bậc nếu đổ liền
+Tầng 1 (kết cấu T2),TỔNG VÁN 12 MM,12 mm,995.41,335,368,Đủ cả thang/dốc
+Tầng 1 (kết cấu T2),TỔNG DIỆN TÍCH CỐP PHA (khung chính),12+18 mm,1999.89,672,740,
+Tầng 1 (kết cấu T2),TỔNG DIỆN TÍCH CỐP PHA (gồm thang/dốc),12+18 mm,2095.27,704,775,
+Hầm (tham khảo KC-25),Vách hầm VH1–VH7 (chưa có trong mô hình 3D),12 hoặc 18 mm,cần kiểm DXF,-,-,"KC-25 ghi VH1=21,23m; VH2=7,02m; VH3=41,01m; VH4=8,40m; VH5=27,74m; VH6=46,02m; VH7=3,39m (tổng dài 154,81 m, dày 300 mm)"
+Hầm (tham khảo),Thành biên bản nền hầm (300 mm),12 mm,45.73,16,17,"Chu vi 152,44 m x 0,30 m"
+Luân chuyển Hầm → T1,Mua tối thiểu 18 mm (max Hầm/T1),18 mm,1350.57,454,500,"Giả thiết luân chuyển 100%, chưa tính hao hụt lần 2"
+Luân chuyển Hầm → T1,Mua tối thiểu 12 mm (max Hầm/T1),12 mm,995.41,335,368,"Giả thiết luân chuyển 100%, chưa tính hao hụt lần 2"
