@@ -2,7 +2,7 @@
 Mô hình;Số cụm;cụm;147;94;241;Theo đúng quy tắc mẫu 4 ô XA5–XA7
 Mô hình;Vị trí cột chống;vị trí;1344;950;2294;Gồm 77 chân hàng ngoài dầm biên trên phần đất dư ~10 cm
 Chi tiết cột;Cây đứng 500 mm;đoạn;0;630;630;Màu tím
-Chi tiết cột;Cây đứng 2000 mm;đoạn;362;0;362;Màu xanh dương (khu hạ cốt -0.550 m)
+Chi tiết cột;Cây đứng 2000 mm;đoạn;362;0;362;Màu xanh dương (khu hạ cốt -0,550 m)
 Chi tiết cột;Cây đứng 2500 mm;đoạn;490;950;1440;Màu xanh lục
 Chi tiết cột;Cây đứng 2700 mm;đoạn;492;0;492;Màu đỏ san hô
 Mô hình;Tổng đoạn cây đứng;đoạn;1344;1580;2924;
@@ -15,21 +15,21 @@ Mô hình;Giằng ngang theo nhịp thực (<1145 mm);thanh;4649;3915;8564;Giố
 Cộng nhóm;Tổng giằng ngang;thanh;4697;3915;8612;
 Mô hình;Giằng chéo biên (Ø34 minh họa);thanh;1342;807;2149;4 mặt biên mỗi cụm, xen kẽ tầng 0→1 / 1→2
 Mô hình;Ván đáy 18 mm (nguyên mảng);mảng;147;94;241;Không phải số tấm mua
-Mô hình;Diện tích ván đáy 18 mm;m²;198.74;939.91;1138.66;Chưa tính hao hụt cắt
-Mô hình;Xà gồ chính 50x100;thanh;672;267;939;Tổng 1501.8 md
-Mô hình;Xà gồ phụ 50x50;thanh;363;984;1347;Tổng 4319.9 md
+Mô hình;Diện tích ván đáy 18 mm;m²;198,74;939,91;1138,66;Chưa tính hao hụt cắt
+Mô hình;Xà gồ chính 50x100;thanh;672;267;939;Tổng 1501,8 md
+Mô hình;Xà gồ phụ 50x50;thanh;363;984;1347;Tổng 4319,9 md
 Quy đổi lý thuyết;Phôi xà gồ chính 1500 mm;phôi;672;837;1509;Chưa tái dùng đầu dư/hao hụt
 Quy đổi lý thuyết;Phôi xà gồ phụ 1500 mm;phôi;1273;2287;3560;Chưa tái dùng đầu dư/hao hụt
 Quy đổi lý thuyết;Phôi xà gồ chính 3000 mm;phôi;672;526;1198;Chưa tái dùng đầu dư/hao hụt
 Quy đổi lý thuyết;Phôi xà gồ phụ 3000 mm;phôi;736;1348;2084;Chưa tái dùng đầu dư/hao hụt
-Cốp pha 18 mm;Đáy dầm + đáy sàn (thực theo khối BT);m²;205.26;951.30;1156.56;Theo Cop-pha-Ham.csv (mô hình giáo: 198.74 + 939.91 = 1138.66 m²)
-Cốp pha 18 mm;Đáy cầu thang + đáy dốc hầm;m²;-;194.01;194.01;Thang 60.17 m² + dốc hầm 133.84 m²
-Cốp pha 18 mm;Tổng diện tích ván 18 mm;m²;205.26;1145.31;1350.57;454 tấm 1220x2440 lý thuyết | 500 tấm (+10% hao hụt)
-Cốp pha 12 mm;Thành dầm (trừ giao sàn, cột, dầm ngang);m²;550.17;-;550.17;Theo Cop-pha-Ham.csv
-Cốp pha 12 mm;Thành biên sàn / giật cốt / lỗ mở;m²;-;14.80;14.80;Theo Cop-pha-Ham.csv
-Cốp pha 12 mm;Cột (58 cột, 4 mặt trừ nút dầm/sàn);m²;-;322.46;322.46;Có thể đổi sang 18 mm nếu muốn cứng hơn
-Cốp pha 12 mm;Thành cầu thang + thành dốc hầm;m²;-;41.92;41.92;Thang 32.06 m² (chưa gồm cổ bậc) + dốc hầm 9.86 m²
-Cốp pha 12 mm;Tổng diện tích ván 12 mm;m²;550.17;379.18;929.35;313 tấm 1220x2440 lý thuyết | 344 tấm (+10% hao hụt)
-Tổng cốp pha;Tổng cốp pha Hầm (18 mm + 12 mm);m²;755.43;1524.49;2279.92;767 tấm lý thuyết (454+313) | 844 tấm +10% (500+344)
-Cốp pha tham khảo;Thành biên bản nền hầm 300 mm (12 mm);m²;-;45.73;45.73;"16 / 17 tấm; chưa cộng vào tổng trên"
-Cốp pha tham khảo;Vách hầm VH1–VH7 (12 hoặc 18 mm);m²;-;-;chưa có;"Dài 154.81 m, dày 300 mm (KC-25); chưa dựng trong mô hình 3D"
+Cốp pha 18 mm;Đáy dầm + đáy sàn (thực theo khối BT);m²;205,26;951,30;1156,56;Theo Cop-pha-Ham.csv (mô hình giáo: 198,74 + 939,91 = 1138,66 m²)
+Cốp pha 18 mm;Đáy cầu thang + đáy dốc hầm;m²;-;194,01;194,01;Thang 60,17 m² + dốc hầm 133,84 m²
+Cốp pha 18 mm;Tổng diện tích ván 18 mm;m²;205,26;1145,31;1350,57;454 tấm 1220x2440 lý thuyết | 500 tấm (+10% hao hụt)
+Cốp pha 12 mm;Thành dầm (trừ giao sàn, cột, dầm ngang);m²;550,17;-;550,17;Theo Cop-pha-Ham.csv
+Cốp pha 12 mm;Thành biên sàn / giật cốt / lỗ mở;m²;-;14,80;14,80;Theo Cop-pha-Ham.csv
+Cốp pha 12 mm;Cột (58 cột, 4 mặt trừ nút dầm/sàn);m²;-;322,46;322,46;Có thể đổi sang 18 mm nếu muốn cứng hơn
+Cốp pha 12 mm;Thành cầu thang + thành dốc hầm;m²;-;41,92;41,92;Thang 32,06 m² (chưa gồm cổ bậc) + dốc hầm 9,86 m²
+Cốp pha 12 mm;Tổng diện tích ván 12 mm;m²;550,17;379,18;929,35;313 tấm 1220x2440 lý thuyết | 344 tấm (+10% hao hụt)
+Tổng cốp pha;Tổng cốp pha Hầm (18 mm + 12 mm);m²;755,43;1524,49;2279,92;767 tấm lý thuyết (454+313) | 844 tấm +10% (500+344)
+Cốp pha tham khảo;Thành biên bản nền hầm 300 mm (12 mm);m²;-;45,73;45,73;"16 / 17 tấm; chưa cộng vào tổng trên"
+Cốp pha tham khảo;Vách hầm VH1–VH7 (12 hoặc 18 mm);m²;-;-;chưa có;"Dài 154,81 m, dày 300 mm (KC-25); chưa dựng trong mô hình 3D"

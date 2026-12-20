@@ -1,6 +1,6 @@
 ﻿Phạm vi;Hạng mục;Đơn vị;Chống dầm (D);Chống sàn (S);Tổng;Ghi chú
 Mô hình;Số cụm;cụm;178;114;292;Tầng 1 → Sàn tầng 2 (+4200 / +4150)
-Mô hình;Vị trí cột chống;vị trí;1499;821;2320;Gồm vùng dốc hầm, -0.550, WC1 -0.050 và sân ngoài -0.450
+Mô hình;Vị trí cột chống;vị trí;1499;821;2320;Gồm vùng dốc hầm, -0,550, WC1 -0,050 và sân ngoài -0,450
 Chi tiết cột;Cây đứng 500 mm;đoạn;965;18;983;
 Chi tiết cột;Cây đứng 1000 mm;đoạn;390;640;1030;
 Chi tiết cột;Cây đứng 1500 mm;đoạn;63;112;175;
@@ -17,19 +17,19 @@ Mô hình;Giằng ngang theo nhịp thực (<1145 mm);thanh;7847;4546;12393;Theo
 Cộng nhóm;Tổng giằng ngang;thanh;7976;4546;12522;
 Mô hình;Giằng chéo biên (Ø34 minh họa);thanh;1487;742;2229;
 Mô hình;Ván đáy 18 mm (nguyên mảng);mảng;178;114;292;Không phải số tấm mua
-Mô hình;Diện tích ván đáy 18 mm;m²;218.25;804.04;1022.29;Chưa tính hao hụt cắt
-Mô hình;Xà gồ chính 50x100;thanh;761;273;1034;Tổng 1418.0 md
-Mô hình;Xà gồ phụ 50x50;thanh;439;1018;1457;Tổng 4145.8 md
+Mô hình;Diện tích ván đáy 18 mm;m²;218,25;804,04;1022,29;Chưa tính hao hụt cắt
+Mô hình;Xà gồ chính 50x100;thanh;761;273;1034;Tổng 1418,0 md
+Mô hình;Xà gồ phụ 50x50;thanh;439;1018;1457;Tổng 4145,8 md
 Quy đổi lý thuyết;Phôi xà gồ chính 1500 mm;phôi;761;746;1507;Chưa tái dùng đầu dư/hao hụt
 Quy đổi lý thuyết;Phôi xà gồ phụ 1500 mm;phôi;1446;2082;3528;Chưa tái dùng đầu dư/hao hụt
 Quy đổi lý thuyết;Phôi xà gồ chính 3000 mm;phôi;761;471;1232;Chưa tái dùng đầu dư/hao hụt
 Quy đổi lý thuyết;Phôi xà gồ phụ 3000 mm;phôi;841;1202;2043;Chưa tái dùng đầu dư/hao hụt
-Cốp pha 18 mm;Đáy dầm + đáy sàn (thực theo khối BT);m²;228.45;810.21;1038.66;Theo Cop-pha-Tang-1.csv (mô hình giáo: 218.25 + 804.04 = 1022.29 m²)
-Cốp pha 18 mm;Đáy cầu thang (bản nghiêng + chiếu nghỉ + dầm nghỉ);m²;-;61.20;61.20;Theo Cop-pha-Tang-1.csv
-Cốp pha 18 mm;Tổng diện tích ván 18 mm;m²;228.45;871.41;1099.86;370 tấm 1220x2440 lý thuyết | 407 tấm (+10% hao hụt)
-Cốp pha 12 mm;Thành dầm (trừ giao sàn, cột, dầm ngang);m²;625.44;-;625.44;Theo Cop-pha-Tang-1.csv
-Cốp pha 12 mm;Thành biên sàn / giật cốt / lỗ mở;m²;-;1.52;1.52;Theo Cop-pha-Tang-1.csv
-Cốp pha 12 mm;Cột (46 cột, 4 mặt trừ nút dầm/sàn);m²;-;334.27;334.27;Có thể đổi sang 18 mm nếu muốn cứng hơn
-Cốp pha 12 mm;Thành cầu thang (chưa gồm cổ bậc);m²;-;34.18;34.18;Cần cộng thêm ván cổ bậc nếu đổ liền
-Cốp pha 12 mm;Tổng diện tích ván 12 mm;m²;625.44;369.97;995.41;335 tấm 1220x2440 lý thuyết | 368 tấm (+10% hao hụt)
-Tổng cốp pha;Tổng cốp pha Tầng 1 (18 mm + 12 mm);m²;853.89;1241.38;2095.27;705 tấm lý thuyết (370+335) | 775 tấm +10% (407+368)
+Cốp pha 18 mm;Đáy dầm + đáy sàn (thực theo khối BT);m²;228,45;810,21;1038,66;Theo Cop-pha-Tang-1.csv (mô hình giáo: 218,25 + 804,04 = 1022,29 m²)
+Cốp pha 18 mm;Đáy cầu thang (bản nghiêng + chiếu nghỉ + dầm nghỉ);m²;-;61,20;61,20;Theo Cop-pha-Tang-1.csv
+Cốp pha 18 mm;Tổng diện tích ván 18 mm;m²;228,45;871,41;1099,86;370 tấm 1220x2440 lý thuyết | 407 tấm (+10% hao hụt)
+Cốp pha 12 mm;Thành dầm (trừ giao sàn, cột, dầm ngang);m²;625,44;-;625,44;Theo Cop-pha-Tang-1.csv
+Cốp pha 12 mm;Thành biên sàn / giật cốt / lỗ mở;m²;-;1,52;1,52;Theo Cop-pha-Tang-1.csv
+Cốp pha 12 mm;Cột (46 cột, 4 mặt trừ nút dầm/sàn);m²;-;334,27;334,27;Có thể đổi sang 18 mm nếu muốn cứng hơn
+Cốp pha 12 mm;Thành cầu thang (chưa gồm cổ bậc);m²;-;34,18;34,18;Cần cộng thêm ván cổ bậc nếu đổ liền
+Cốp pha 12 mm;Tổng diện tích ván 12 mm;m²;625,44;369,97;995,41;335 tấm 1220x2440 lý thuyết | 368 tấm (+10% hao hụt)
+Tổng cốp pha;Tổng cốp pha Tầng 1 (18 mm + 12 mm);m²;853,89;1241,38;2095,27;705 tấm lý thuyết (370+335) | 775 tấm +10% (407+368)
