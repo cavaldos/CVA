@@ -1,0 +1,29 @@
+# macOS / Windows metadata
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+Thumbs.db
+desktop.ini
+
+# CAD lock files, backups, temp files, and generated logs
+*.cadcraft-lock
+.~*.sc.lock
+.~*
+~$*
+*.lock
+*.lck
+*.bak
+*.sc.bak
+*~
+*.swp
+*.swo
+*.tmp
+*.temp
+*.dwl
+*.dwl2
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
